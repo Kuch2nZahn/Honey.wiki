@@ -1,6 +1,6 @@
 ## Honey
 
-* [Home](https://github.com/TheWebcode/Honey/wiki/Honey)
+* [Home](https://github.com/TheWebcode/Honey/wiki)
 * [Create Custom Guis with Honey](https://github.com/TheWebcode/Honey/wiki/Create-your-own-Guis-with-Honey)
 
 ## Found a bug or want to help?
