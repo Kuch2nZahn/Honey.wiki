@@ -4,7 +4,7 @@ To add Honey to your project, add the following lines of code to your build.grad
 ```java
 repositories {
     maven {
-	name = "MavenCentral"
+	name = "Sonatype"
 	url = "https://s01.oss.sonatype.org/content/repositories/releases/"
     }
 }
