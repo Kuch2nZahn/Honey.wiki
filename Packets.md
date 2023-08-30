@@ -203,6 +203,6 @@ As a target we can either specify the UUID of a specific player, or simply Honey
 Now we send the packet with the following line of code:
 
 ```java
-        HoneyPacketServer.sendPacket(packet);
+        Honey.sendPacket(packet);
 
 ```
