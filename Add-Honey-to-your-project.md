@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.thewebcode:Honey:1.1.0")
+    implementation("io.github.thewebcode:Honey:1.2.1")
 }
 ```
 
@@ -28,7 +28,7 @@ dependencies {
     <dependency>
         <groupId>io.github.thewebcode</groupId>
         <artifactId>Honey</artifactId>
-        <version>1.1.0</version>
+        <version>1.2.1</version>
     </dependency>
 </dependencies>
 ```
