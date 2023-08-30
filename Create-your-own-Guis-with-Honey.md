@@ -90,4 +90,4 @@ Now we send the package with the following line of code:
         HoneyPacketServer.sendPacket(packet);
 ```
 
-To learn more about how packets work and how to send them correctly, [click here](https://github.com/TheWebcode/Honey/wiki/This-page-was-not-found-:\()
+To learn more about how packets work and how to send them correctly, [click here](https://github.com/HoneyFromSpigot/Honey/wiki/Packets)
