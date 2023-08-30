@@ -87,7 +87,7 @@ In order for the packet to arrive where it is supposed to arrive, we still have 
 Now we send the package with the following line of code:
 
 ```java
-        HoneyPacketServer.sendPacket(packet);
+        Honey.sendPacket(packet);
 ```
 
 To learn more about how packets work and how to send them correctly, [click here](https://github.com/HoneyFromSpigot/Honey/wiki/Packets)
